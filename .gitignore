@@ -12,3 +12,6 @@ crash.*.log
 *.pem
 !terraform.tfvars.example
 !.terraform.lock.hcl
+.bootstrap-venv/
+backend-runtime-policy.json
+backend-runtime-policy.json
